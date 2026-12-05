@@ -23,10 +23,13 @@ a:focus-visible { outline: 3px solid #b85e29; outline-offset: 5px; }
 .nav a:hover { text-decoration: underline; }
 .cover { background: var(--green); color: var(--cream); border-bottom: 5px solid var(--brass); }
 .cover-grid { padding-block: clamp(2.2rem,5vw,5rem); display: grid; grid-template-columns: .88fr 1.25fr; align-items: center; gap: clamp(2rem,5vw,5rem); }
-.overline { color: var(--brass); font-weight: 700; font-size: .77rem; letter-spacing: .14em; text-transform: uppercase; }
-h1 { margin-block: .7rem 1.1rem; font: 600 clamp(3.3rem,6.25vw,5.8rem)/.94 var(--display); letter-spacing: -.055em; }
+h1 { font: 600 clamp(3.3rem,6.25vw,5.8rem)/.94 var(--display); letter-spacing: -.055em; }
 h1 span { display: block; }
+.game-subtitle { margin: .65rem 0 1rem; color: var(--brass); font: 600 clamp(1.1rem,2vw,1.4rem)/1.25 var(--display); }
 .intro { max-width: 37ch; color: #f0efdb; font-size: clamp(1rem,1.4vw,1.12rem); }
+.gameplay-link { display: inline-flex; gap: .65rem; align-items: center; margin-top: 1.25rem; padding: .55rem 1rem; border-radius: .3rem; color: var(--green); background: var(--brass); font-weight: 700; text-decoration: none; }
+.gameplay-link:hover { background: var(--cream); }
+.gameplay-link:focus-visible { outline-color: white; }
 .shelf img { display: block; width: 100%; height: auto; border: 1px solid #b68d51; border-radius: .45rem; box-shadow: 0 5px 17px #102b294d; }
 .shelf figcaption { margin-top: .65rem; color: #e9dec2; font-size: .78rem; }
 .shelf figcaption span { margin-inline: .24rem; }
