@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#153e3a">
   <meta name="description" content="Follow the development of Adventuring Party, Matthew Hondrakis’s toy-box roguelike auto-battler.">
   <title>Adventuring Party · Matthew Hondrakis</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script defer src="clip-viewer.js"></script>
 </head>
 <body>
   <header class="masthead">
@@ -36,7 +37,7 @@
       </div>
       <div class="entries">
         <article>
-          <a class="preview knight" href="assets/knight-in-motion.gif?v=2" aria-label="Watch the Knight travel and attack (animated GIF)">
+          <a class="preview knight" href="assets/knight-in-motion-17bf82b52e10.webp" aria-label="Watch the Knight travel and attack">
             <img src="assets/knight.webp?v=2" width="960" height="291" alt="" loading="lazy">
             <span class="watch"><span class="play" aria-hidden="true"></span>Watch animation</span>
           </a>
@@ -44,7 +45,7 @@
           <p>Each toy now takes its stand along for the ride. The front hero hops first and their partner follows a beat later. In battle, the Knight’s Twin Slash leaves two crossing strokes of scarlet enamel.</p>
         </article>
         <article>
-          <a class="preview wizard" href="assets/wizard-casts.gif?v=2" aria-label="Watch six Wizard spells in combat (animated GIF)">
+          <a class="preview wizard" href="assets/wizard-casts-fa120a334aec.webp" aria-label="Watch six Wizard spells in combat">
             <img src="assets/wizard.webp?v=2" width="770" height="323" alt="" loading="lazy">
             <span class="watch"><span class="play" aria-hidden="true"></span>Watch animation</span>
           </a>
@@ -58,5 +59,12 @@
       </aside>
     </section>
   </main>
+  <dialog class="clip-viewer" aria-labelledby="clip-title">
+    <header>
+      <h2 id="clip-title"></h2>
+      <form method="dialog"><button autofocus>Close</button></form>
+    </header>
+    <img class="clip-image" alt="">
+  </dialog>
 </body>
 </html>

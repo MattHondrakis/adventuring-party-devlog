@@ -45,6 +45,12 @@ article p { max-width:57ch; }
 .process-note { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #b9ad8d; }
 .process-note h3 { margin-top: 0; }
 .process-note p { max-width: 68ch; }
+.clip-viewer { max-width: min(96vw, 1000px); max-height: 94vh; padding: .75rem; border: 1px solid #b9ad8d; border-radius: .5rem; color: var(--ink); background: var(--paper); }
+.clip-viewer::backdrop { background: rgb(17 32 29 / 72%); }
+.clip-viewer header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .65rem; }
+.clip-viewer h2 { font-size: clamp(1.1rem, 3vw, 1.65rem); }
+.clip-viewer button { font: 600 .9rem var(--text); cursor: pointer; color: var(--cream); background: var(--green); border: 0; border-radius: .25rem; padding: .45rem .8rem; }
+.clip-image { display: block; max-width: 100%; max-height: 75vh; height: auto; object-fit: contain; }
 @media (max-width: 780px) {
   .cover-grid { grid-template-columns:1fr; gap:1.7rem; }
   h1 span { display:inline; }
