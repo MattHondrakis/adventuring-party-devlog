@@ -42,6 +42,9 @@ time { color: var(--muted); font-size: .9rem; }
 .play { width:0; height:0; border-top:4px solid transparent; border-bottom:4px solid transparent; border-left:6px solid currentColor; }
 h3 { margin-block:1rem .45rem; font:600 clamp(1.45rem,2.5vw,2rem)/1.15 var(--display); letter-spacing:-.025em; }
 article p { max-width:57ch; }
+.process-note { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #b9ad8d; }
+.process-note h3 { margin-top: 0; }
+.process-note p { max-width: 68ch; }
 @media (max-width: 780px) {
   .cover-grid { grid-template-columns:1fr; gap:1.7rem; }
   h1 span { display:inline; }
