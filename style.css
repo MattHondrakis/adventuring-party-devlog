@@ -34,7 +34,11 @@ h1 span { display: block; }
 .journal-heading { display:flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; padding-bottom: 1.1rem; border-bottom: 1px solid #b9ad8d; }
 h2 { font: 600 clamp(2rem,4vw,3.25rem)/1.12 var(--display); letter-spacing: -.045em; }
 time { color: var(--muted); font-size: .9rem; }
-.entries { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.1rem; margin-top: 1.5rem; }
+.live-battle p { max-width: 72ch; }
+.live-battle video { display: block; width: 100%; max-width: 1280px; height: auto; margin: 1rem 0 .35rem; border-radius: .4rem; background: #172522; }
+.video-link { font-size: .9rem; }
+.earlier-date { display: block; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #b9ad8d; }
+.entries { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.1rem; }
 .preview { display:block; position:relative; overflow:hidden; border-radius:.4rem; background:#d7e3d1; border:1px solid #c1c7ac; }
 .preview img { display:block; width:100%; height:auto; aspect-ratio:3/1; object-fit:cover; object-position:center 55%; }
 .watch { position:absolute; bottom:.5rem; left:.55rem; display:flex; align-items:center; gap:.5rem; border-radius:4px; padding:.28rem .6rem; font-size:.76rem; font-weight:600; color:#fff9e7; background:#163c35; }
